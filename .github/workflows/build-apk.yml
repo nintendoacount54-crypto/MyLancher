@@ -1,4 +1,4 @@
-name: Build MYLUNCHER APK
+name: Build MYLUNCHER Galaxy S26 Offline APK
 
 on:
   push:
@@ -15,9 +15,11 @@ jobs:
 
       - name: Extract ZIP if uploaded directly
         run: |
-          if [ -f "MYLUNCHER.zip" ]; then
-            unzip -o MYLUNCHER.zip
-          fi
+          for f in *.zip; do
+            if [ -f "$f" ]; then
+              unzip -o "$f"
+            fi
+          done
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
