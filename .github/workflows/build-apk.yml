@@ -1,4 +1,4 @@
-name: Build MYLUNCHER Galaxy S26 v5 Full Takeover APK
+name: Build MYLUNCHER OneUI7 v6 APK
 
 on:
   push:
@@ -13,10 +13,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Extract MYLUNCHER-v5.zip
+      - name: Extract MYLUNCHER-v6.zip
         run: |
-          if [ -f "MYLUNCHER-v5.zip" ]; then
-            unzip -o MYLUNCHER-v5.zip
+          if [ -f "MYLUNCHER-v6.zip" ]; then
+            unzip -o MYLUNCHER-v6.zip
           else
             for f in *.zip; do
               if [ -f "$f" ]; then
