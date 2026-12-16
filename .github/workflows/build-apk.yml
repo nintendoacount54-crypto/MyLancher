@@ -1,4 +1,4 @@
-name: Build MYLUNCHER OneUI7 v6 APK
+name: Build MYLUNCHER One UI 8 v7 Total Takeover APK
 
 on:
   push:
@@ -13,10 +13,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Extract MYLUNCHER-v6.zip
+      - name: Extract MYLUNCHER-v7.zip
         run: |
-          if [ -f "MYLUNCHER-v6.zip" ]; then
-            unzip -o MYLUNCHER-v6.zip
+          if [ -f "MYLUNCHER-v7.zip" ]; then
+            unzip -o MYLUNCHER-v7.zip
           else
             for f in *.zip; do
               if [ -f "$f" ]; then
